@@ -6,11 +6,9 @@ A Chrome extension that lets you move a conversation between AI chatbots with on
 
 ## Why I built this
 
-Sometimes I am halfway through a conversation and I get the feeling that a different AI would handle the next part better. Maybe I am doing a coding problem on ChatGPT and I want to see how Claude reasons through it. Or I am getting a generic answer from one model and I want to try another without starting from scratch.
+Sometimes I am halfway through a conversation and feel that a different AI would handle the next part better. Maybe I am doing a coding problem on ChatGPT and I want to see how Claude reasons through it. Or I am getting a generic answer from one model and I want to try another without starting from scratch.
 
 The problem is that switching AI mid-conversation is annoying. You would have to copy all the previous messages, open a new tab, paste everything, and somehow explain the context to the new AI. Most people just do not bother and stick with whatever model they started with, even if it is not giving great answers.
-
-I wanted a button that does all of that for you in one click. So I built it.
 
 ---
 
