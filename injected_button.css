@@ -1,0 +1,57 @@
+#ctb-float-btn {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  z-index: 2147483647;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 10px 16px;
+  background: #7c3aed;
+  color: #fff;
+  border-radius: 999px;
+  font-family: system-ui, -apple-system, sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 4px 14px rgba(124, 58, 237, 0.45);
+  transition: background 0.15s, transform 0.15s, box-shadow 0.15s;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+#ctb-float-btn:hover {
+  background: #6d28d9;
+  transform: translateY(-1px);
+  box-shadow: 0 6px 20px rgba(124, 58, 237, 0.55);
+}
+
+#ctb-float-btn:active {
+  transform: translateY(0);
+}
+
+#ctb-float-btn[aria-disabled="true"] {
+  cursor: not-allowed;
+  opacity: 0.75;
+}
+
+#ctb-float-btn .ctb-icon {
+  font-size: 15px;
+  line-height: 1;
+}
+
+#ctb-float-btn .ctb-label {
+  line-height: 1;
+}
+
+#ctb-float-btn.ctb-loading {
+  background: #4b5563;
+}
+
+#ctb-float-btn.ctb-done {
+  background: #059669;
+}
+
+#ctb-float-btn.ctb-error {
+  background: #dc2626;
+}

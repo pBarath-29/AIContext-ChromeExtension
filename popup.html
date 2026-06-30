@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chat Teleporter</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header>
+    <span class="logo">⚡</span>
+    <h1>Chat Teleporter</h1>
+  </header>
+
+  <section>
+    <p class="label">Send conversation to:</p>
+    <div class="cards">
+      <button class="card" id="card-claude" data-dest="claude">
+        <span class="card-icon">🤖</span>
+        <div class="card-body">
+          <strong>Claude</strong>
+          <span>claude.ai</span>
+        </div>
+        <span class="card-check" aria-hidden="true">✓</span>
+      </button>
+      <button class="card" id="card-chatgpt" data-dest="chatgpt">
+        <span class="card-icon">💬</span>
+        <div class="card-body">
+          <strong>ChatGPT</strong>
+          <span>chatgpt.com</span>
+        </div>
+        <span class="card-check" aria-hidden="true">✓</span>
+      </button>
+      <button class="card" id="card-deepseek" data-dest="deepseek">
+        <span class="card-icon">🐋</span>
+        <div class="card-body">
+          <strong>DeepSeek</strong>
+          <span>chat.deepseek.com</span>
+        </div>
+        <span class="card-check" aria-hidden="true">✓</span>
+      </button>
+      <button class="card" id="card-gemini" data-dest="gemini">
+        <span class="card-icon">✨</span>
+        <div class="card-body">
+          <strong>Gemini</strong>
+          <span>gemini.google.com</span>
+        </div>
+        <span class="card-check" aria-hidden="true">✓</span>
+      </button>
+    </div>
+  </section>
+
+  <section>
+    <label class="broadcast-row" id="broadcast-label">
+      <span class="broadcast-icon">📡</span>
+      <span class="broadcast-text">Broadcast to all</span>
+      <div class="toggle" id="broadcast-toggle" role="switch" aria-checked="false" tabindex="0">
+        <div class="toggle-knob"></div>
+      </div>
+    </label>
+  </section>
+
+  <section id="stats-section" class="hidden">
+    <div class="stats-row" id="stats-row"></div>
+  </section>
+
+  <footer>No data leaves your browser &middot; Alt+T to teleport</footer>
+
+  <script src="popup.js"></script>
+</body>
+</html>

@@ -1,0 +1,152 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  width: 300px;
+  font-family: system-ui, -apple-system, sans-serif;
+  background: #0f0f13;
+  color: #e5e7eb;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.logo { font-size: 20px; }
+
+h1 {
+  font-size: 15px;
+  font-weight: 700;
+  color: #f3f4f6;
+}
+
+.label {
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #6b7280;
+  margin-bottom: 8px;
+}
+
+/* 2x2 grid for 4 destination cards */
+.cards {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+  padding: 10px 8px;
+  background: #1c1c24;
+  border: 2px solid #2d2d3a;
+  border-radius: 10px;
+  cursor: pointer;
+  text-align: center;
+  color: #e5e7eb;
+  transition: border-color 0.15s, background 0.15s;
+  width: 100%;
+  position: relative;
+}
+
+.card:hover { background: #23232f; border-color: #4b4b60; }
+.card.active { border-color: #7c3aed; background: #1e1030; }
+
+.card-icon { font-size: 22px; }
+
+.card-body {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.card-body strong { font-size: 12px; font-weight: 600; }
+.card-body span   { font-size: 10px; color: #6b7280; }
+
+.card-check {
+  position: absolute;
+  top: 6px;
+  right: 8px;
+  font-size: 11px;
+  color: #7c3aed;
+  opacity: 0;
+  transition: opacity 0.15s;
+}
+.card.active .card-check { opacity: 1; }
+
+/* ── Broadcast toggle ─────────────────────────────────────────────────────── */
+
+.broadcast-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  user-select: none;
+}
+
+.broadcast-icon { font-size: 16px; }
+
+.broadcast-text {
+  flex: 1;
+  font-size: 13px;
+  color: #d1d5db;
+}
+
+.toggle {
+  width: 36px;
+  height: 20px;
+  background: #374151;
+  border-radius: 999px;
+  position: relative;
+  transition: background 0.2s;
+  flex-shrink: 0;
+  cursor: pointer;
+}
+
+.toggle.active { background: #7c3aed; }
+
+.toggle-knob {
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  width: 16px;
+  height: 16px;
+  background: #fff;
+  border-radius: 50%;
+  transition: transform 0.2s;
+}
+
+.toggle.active .toggle-knob { transform: translateX(16px); }
+
+/* ── Stats section ────────────────────────────────────────────────────────── */
+
+.hidden { display: none; }
+
+#stats-section {
+  border-top: 1px solid #1f1f2e;
+  padding-top: 10px;
+}
+
+.stats-row {
+  font-size: 11px;
+  color: #6b7280;
+  letter-spacing: 0.02em;
+}
+
+footer {
+  font-size: 10px;
+  color: #374151;
+  text-align: center;
+}
