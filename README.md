@@ -2,6 +2,8 @@
 
 A Chrome extension that lets you move a conversation between AI chatbots with one click. It works across ChatGPT, Claude, DeepSeek, and Gemini, in any direction. Click the button on whichever AI you are currently talking to, pick a destination, and the extension handles the rest.
 
+watch the demo @ https://youtu.be/ELHlBhe4FKw
+
 ---
 
 ## Why I built this
